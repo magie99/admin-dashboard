@@ -1,15 +1,16 @@
 body{
     font-size: 18px;
     box-sizing: border-box;
+    margin: 0px;
 }
 
 .container{
     display: grid;
-    grid-template: 1fr 5fr / 1fr 5fr;
+    grid-template: 1fr 5fr / 1fr 6fr;
 }
 
 .header{
-    background-color: brown;
+    background-color: whitesmoke;
     grid-column: 2 / 3;
     height: 170px;
     display: grid;
@@ -23,8 +24,9 @@ body{
 
 
 .sidebar{
-    color: white;
-    background-color: aqua;
+    padding: 15px;
+    color: whitesmoke;
+    background-color: rgb(64, 112, 64);
     font-size: 2rem;
     grid-column: 1 / 2;
     grid-row: 1 / 3;
@@ -43,6 +45,18 @@ body{
 
 .sidebar-bottom{
     grid-row: 3 / 4;
+}
+
+.sidebar svg{
+    fill: white;
+    width: 25px;
+}
+
+.sidebar div div{
+    display: grid;
+    grid-auto-flow: column;
+    gap: 15px;
+    justify-content: start;
 }
 
 .content{
