@@ -12,7 +12,15 @@ body{
     background-color: brown;
     grid-column: 2 / 3;
     height: 170px;
+    display: grid;
+    grid-template: 1fr 1fr / 2fr 1fr;
 }
+
+.header > div{
+    display: grid;
+    grid-auto-flow: column;
+}
+
 
 .sidebar{
     color: white;
@@ -57,9 +65,24 @@ body{
  .card-container .headline{
     grid-column: 1 / 2;
  }
+
 .card{
     background-color: yellow;
     height: 150px;
     width: 200px;
 }
+
+.vert-card{
+    display: grid;
+    background-color: bisque;
+    padding: 5px;
+    height: 40%;
+    width: 90%;
+    font-size: 12px;
+}
+
+.trending{
+    display: flex;
+}
+
 
