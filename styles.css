@@ -10,16 +10,71 @@ body{
 }
 
 .header{
-    background-color: whitesmoke;
+    padding: 15px;
+    padding-left: 40px;
+    padding-right: 30px;
+    background-color: white;
+    box-shadow: 0px 4px 5px rgba(0, 0, 0, 0.2);
+    z-index: 10; 
     grid-column: 2 / 3;
-    height: 170px;
+    height: 160px;
     display: grid;
     grid-template: 1fr 1fr / 2fr 1fr;
+}
+
+.header svg{
+    width: 25px;
 }
 
 .header > div{
     display: grid;
     grid-auto-flow: column;
+}
+
+.header-top-right{
+    align-items: center;
+    justify-content: end;
+    gap: 15px;
+}
+
+.header-top-left{
+    align-items: center;
+    justify-content: start;
+    gap: 15px;
+}
+
+#searchbar{
+    background-color: rgb(206, 232, 202);
+    height: 25px;
+    width: 40vw;
+    border: 1px solid rgb(206, 232, 202);
+    border-radius: 20px;
+}
+
+.header-bottom-left{
+    justify-content: start;
+    align-items: center;
+    font-size: 14px;
+}
+
+.header-bottom-left span{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.header-bottom-right{
+    align-items: center;
+    justify-content: end;
+    gap: 15px;
+}
+
+.header-bottom-right button{
+    color: white;
+    background-color: rgb(64, 112, 64);
+    border: solid 1px white;
+    border-radius: 50px;
+    width: 80px;
+    height: 35px;
 }
 
 
@@ -60,7 +115,7 @@ body{
 }
 
 .content{
-    background-color: aquamarine;
+    background-color: rgb(206, 232, 202);
     grid-column: 2 / 3;
     grid-row: 2 / 3;
     display: grid;
@@ -81,7 +136,7 @@ body{
  }
 
 .card{
-    background-color: yellow;
+    background-color: white;
     height: 150px;
     width: 200px;
 }
