@@ -1,0 +1,1 @@
+A simple admin dashboard as part of the odin project.
